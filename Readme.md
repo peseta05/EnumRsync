@@ -1,6 +1,6 @@
 # 📂 EnumRsync
 
-Herramienta en Bash para la enumeración de módulos y fuerza bruta en servicios **Rsync** mediante diccionarios.
+Herramienta en Bash para la enumeración de módulos y fuerza bruta en servicios **[Rsync](https://hacktricks.wiki/es/network-services-pentesting/873-pentesting-rsync.html)** mediante diccionarios.
 
 ## ✨ ¿Cómo funciona?
 
