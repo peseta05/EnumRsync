@@ -45,6 +45,6 @@ Si quieres usar **EnumRsync** desde cualquier parte de tu terminal, sigue estos 
 
 ## 🛠 Requisitos
 
-- Bash, `rsync`, `timeout`, `grep` y un diccionario de palabras (como SecLists).
+- Bash, `rsync`, `timeout`, `grep` y un diccionario de palabras (como [SecLists](https://github.com/danielmiessler/SecLists)).
 
 *Desarrollado con fines educativos y de auditoría de seguridad.*
