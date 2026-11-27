@@ -22,9 +22,9 @@ El script evalúa un archivo de diccionario y consulta cada término contra el s
    chmod +x EnumRsync
    ```
 3. **Ejecutar:**
-   '''bash
+   ```bash
    ./EnumRsync 192.168.1.32 873 /usr/share/seclists/Discovery/Web-Content/common.txt
-   '''
+   ```
 
 Si quieres usar **EnumRsync** desde cualquier parte de tu terminal, sigue estos pasos:
 
