@@ -1,4 +1,4 @@
-# 📂 Rsync-Enum
+# 📂 EnumRsync
 
 Herramienta en Bash para la enumeración de módulos y fuerza bruta en servicios **Rsync** mediante diccionarios.
 
