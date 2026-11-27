@@ -17,18 +17,31 @@ El script evalúa un archivo de diccionario y consulta cada término contra el s
    git clone https://github.com/peseta05/EnumRsync.git
    cd EnumRsync
    ```
-2. **Dar permisos y ejecutar:**
+2. **Dar permisos de ejecución:**
    ```bash
    chmod +x EnumRsync
+   ```
+3. **Ejecutar:
+   '''bash
    ./EnumRsync 192.168.1.32 873 /usr/share/seclists/Discovery/Web-Content/common.txt
+   '''
+
+Si quieres usar **EnumRsync** desde cualquier parte de tu terminal, sigue estos pasos:
+
+1. **Mueve el archivo a /usr/local/bin con el nombre final**
+   ```bash
+   cp EnumRsync /usr/local/bin/EnumRsync
    ```
 
-Para usarlo globalmente en el sistema:
-```bash
-sudo cp EnumRsync /usr/local/bin/EnumRsync
-sudo chmod +x /usr/local/bin/EnumRsync
-EnumRsync 192.168.1.32 873 /usr/share/seclists/Discovery/Web-Content/common.txt
-```
+2. **Asegúrate de que tenga permisos de ejecución**
+   ```bash
+   chmod +x /usr/local/bin/EnumRsync
+   ```
+
+3. **¡Listo! Ahora solo escribe el comando**
+   ```bash
+   EnumRsync 192.168.1.32 873 /usr/share/seclists/Discovery/Web-Content/common.txt
+   ```
 
 ## 🛠 Requisitos
 
