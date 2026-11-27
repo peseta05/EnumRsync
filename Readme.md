@@ -14,20 +14,20 @@ El script evalúa un archivo de diccionario y consulta cada término contra el s
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com
-   cd TU-REPOSITORIO
+   git clone https://github.com/peseta05/EnumRsync.git
+   cd EnumRsync
    ```
 2. **Dar permisos y ejecutar:**
    ```bash
-   chmod +x rsync-enum
-   ./rsync-enum 192.168.1.32 873 /usr/share/seclists/Discovery/Web-Content/common.txt
+   chmod +x EnumRsync
+   ./EnumRsync 192.168.1.32 873 /usr/share/seclists/Discovery/Web-Content/common.txt
    ```
 
 Para usarlo globalmente en el sistema:
 ```bash
-sudo cp rsync-enum /usr/local/bin/rsync-enum
-sudo chmod +x /usr/local/bin/rsync-enum
-rsync-enum 192.168.1.32 873 /usr/share/seclists/Discovery/Web-Content/common.txt
+sudo cp EnumRsync /usr/local/bin/EnumRsync
+sudo chmod +x /usr/local/bin/EnumRsync
+EnumRsync 192.168.1.32 873 /usr/share/seclists/Discovery/Web-Content/common.txt
 ```
 
 ## 🛠 Requisitos
