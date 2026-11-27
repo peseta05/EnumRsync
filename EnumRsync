@@ -1,4 +1,11 @@
 #!/bin/bash
+#Autor: Ignacio Millán Ledesma
+#Alias: Peseta05
+#Especialista en Ciberseguridad en Entornos de las Tecnologías de la Información y Técnico Superior en Administración de Sistemas Informáticos en Red
+#Portafolios: https://peseta05.github.io/Mi-Portafolios/
+#Blog Hacking Ético: https://unhackeretico-notes.blogspot.com/
+#linkedin: https://www.linkedin.com/in/ignacio-mill%C3%A1n-ledesma/
+#Instagram: https://www.instagram.com/peseeta05
 direccion=$1
 puerto=$2
 diccionario=$3
